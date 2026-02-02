@@ -371,9 +371,7 @@ This project was developed as part of a deep learning course/assessment focusing
 - Computer-aided diagnosis systems
 - Model evaluation and validation
 
-//## 📞 Contact
 
-//For questions or collaboration opportunities, please open an issue or reach out through GitHub.
 
 ---
 
@@ -402,4 +400,3 @@ python inference.py
 tensorboard --logdir=v1
 ```
 
-Good luck with your pneumonia detection project! 🏥🔬
